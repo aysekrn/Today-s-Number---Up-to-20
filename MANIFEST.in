@@ -1,0 +1,24 @@
+# MANIFEST.in
+# Bu dosya `python setup.py sdist` ile oluşturulan kaynak dağıtımına
+# hangi ek dosyaların dahil edileceğini belirler.
+# Wheel (bdist_wheel) için setup.py içindeki package_data yeterlidir;
+# ancak her ikisinde de tutarlı olması için burada da belirtiyoruz.
+
+# ── Görseller ─────────────────────────────────────────────────────────
+recursive-include src/todays_number/asset *.png
+recursive-include src/todays_number/asset *.jpg
+recursive-include src/todays_number/asset *.gif
+recursive-include src/todays_number/asset *.svg
+
+# ── Ses dosyaları (ileride eklenebilir) ───────────────────────────────
+recursive-include src/todays_number/asset *.wav
+recursive-include src/todays_number/asset *.mp3
+recursive-include src/todays_number/asset *.ogg
+
+# ── QML arayüz dosyaları ───────────────────────────────────────────────
+recursive-include src/todays_number/views *.qml
+
+# ── Proje kök dosyaları ────────────────────────────────────────────────
+include README.md
+include LICENSE
+include requirements.txt

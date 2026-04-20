@@ -1,0 +1,50 @@
+# =========================
+# Sanal Ortam (Virtual Env)
+# =========================
+venv/
+.venv/
+env/
+.env/
+
+# =========================
+# Derlenmiş Python Dosyaları
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Derleme / Build Çıktıları
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+*.so
+
+# =========================
+# Paketleme Dosyaları (PyInstaller, cx_Freeze vb.)
+# =========================
+*.spec
+
+# =========================
+# IDE ve Editör Dosyaları
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# İşletim Sistemi Dosyaları
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Qt / QML Geçici Dosyaları
+# =========================
+*.qmlc
+*.jsc
